@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kontakt z Elektrostyk – elektryk 24h Warszawa. Telefon: +48 538 530 800. Email: biuro@glant.pl. Glant Sp. z o.o., ul. Zygmunta Słomińskiego 1/42A, 00-204 Warszawa.">
+  <title>Kontakt – Elektrostyk Usługi Elektryczne 24h Warszawa</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Przejdź do treści</a>
+
+  <header class="navbar" id="navbar" x-data="{ open: false }" @scroll.window="$el.classList.toggle('scrolled', window.scrollY > 40)">
+    <div class="navbar__inner container">
+      <a href="index.html" class="navbar__logo" aria-label="Elektrostyk – strona główna">
+        <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true" focusable="false">
+          <rect width="36" height="36" rx="4" fill="#F5C518"/>
+          <path d="M20 4L8 20h10l-2 12 14-16H20L20 4z" fill="#0a0a0a"/>
+        </svg>
+        <span class="navbar__brand">Elektrostyk</span>
+      </a>
+      <nav class="navbar__nav" :class="{ 'navbar__nav--open': open }" aria-label="Nawigacja główna">
+        <a href="index.html" class="navbar__link">Strona główna</a>
+        <a href="uslugi.html" class="navbar__link">Usługi</a>
+        <a href="jakosc.html" class="navbar__link">Jakość</a>
+        <a href="galeria.html" class="navbar__link">Galeria</a>
+        <a href="porady.html" class="navbar__link">Porady</a>
+        <a href="kontakt.html" class="navbar__link" aria-current="page">Kontakt</a>
+        <a href="tel:+48538530800" class="btn btn--accent navbar__cta">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+          +48 538 530 800
+        </a>
+      </nav>
+      <button class="navbar__hamburger" @click="open = !open" :aria-expanded="open.toString()" aria-label="Otwórz menu">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-label section-label--light">Jesteśmy dostępni 24/7</span>
+        <h1 class="page-hero__title">Skontaktuj się<br>z nami</h1>
+        <p class="page-hero__desc">Zadzwoń lub napisz — odpowiemy natychmiast. Działamy całą dobę, 7 dni w tygodniu.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-layout">
+
+          <div class="contact-info-col" data-animate>
+
+            <div class="contact-urgency">
+              <div class="contact-urgency__pulse" aria-hidden="true"></div>
+              <div class="contact-urgency__content">
+                <strong>Awaria? Działamy TERAZ</strong>
+                <p>Dostępni całą dobę, 7 dni w tygodniu</p>
+              </div>
+            </div>
+
+            <a href="tel:+48538530800" class="contact-phone-big">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+              <div>
+                <span class="contact-phone-big__label">Zadzwoń teraz</span>
+                <span class="contact-phone-big__number">+48 538 530 800</span>
+              </div>
+            </a>
+
+            <ul class="contact-info-list">
+              <li>
+                <div class="contact-info-list__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                </div>
+                <div>
+                  <span class="contact-info-list__label">Email</span>
+                  <a href="mailto:biuro@glant.pl" class="contact-info-list__value">biuro@glant.pl</a>
+                </div>
+              </li>
+              <li>
+                <div class="contact-info-list__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                </div>
+                <div>
+                  <span class="contact-info-list__label">Adres</span>
+                  <address style="font-style: normal;" class="contact-info-list__value">
+                    ul. Zygmunta Słomińskiego 1/42A<br>00-204 Warszawa
+                  </address>
+                </div>
+              </li>
+              <li>
+                <div class="contact-info-list__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg>
+                </div>
+                <div>
+                  <span class="contact-info-list__label">Godziny pracy</span>
+                  <span class="contact-info-list__value">Całą dobę, 7 dni w tygodniu<br>W niedziele i święta</span>
+                </div>
+              </li>
+            </ul>
+
+            <div class="contact-firm-data">
+              <h3>Dane firmowe</h3>
+              <table class="firm-table">
+                <tbody>
+                  <tr>
+                    <th scope="row">Firma</th>
+                    <td>Glant Sp. z o.o.</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">NIP</th>
+                    <td>5252683194</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">REGON</th>
+                    <td>365805198</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">KRS</th>
+                    <td>0000645723</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Bank</th>
+                    <td>Alior Bank SA</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Nr konta</th>
+                    <td>98 2490 1044 0000 4200 2076 1989</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="contact-form-col" data-animate>
+            <div class="contact-form-wrap">
+              <h2 class="contact-form-wrap__title">Napisz do nas</h2>
+              <p class="contact-form-wrap__desc">Opisz swój problem lub zapytaj o wycenę — odpiszemy tak szybko jak to możliwe.</p>
+
+              <form class="contact-form" x-data="contactForm()" @submit.prevent="submit()">
+                <div class="form-group">
+                  <label for="name">Imię i nazwisko <span class="form-required" aria-label="pole wymagane">*</span></label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    autocomplete="name"
+                    x-model="form.name"
+                    placeholder="Jan Kowalski"
+                    aria-required="true"
+                    :aria-invalid="errors.name ? 'true' : 'false'"
+                    :aria-describedby="errors.name ? 'name-error' : null"
+                    @blur="validateField('name')"
+                  >
+                  <span class="form-error" id="name-error" x-show="errors.name" x-text="errors.name" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="phone">Telefon <span class="form-required" aria-label="pole wymagane">*</span></label>
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    autocomplete="tel"
+                    x-model="form.phone"
+                    placeholder="+48 000 000 000"
+                    aria-required="true"
+                    :aria-invalid="errors.phone ? 'true' : 'false'"
+                    :aria-describedby="errors.phone ? 'phone-error' : null"
+                    @blur="validateField('phone')"
+                  >
+                  <span class="form-error" id="phone-error" x-show="errors.phone" x-text="errors.phone" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Email</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    autocomplete="email"
+                    x-model="form.email"
+                    placeholder="jan@example.com"
+                    :aria-invalid="errors.email ? 'true' : 'false'"
+                    :aria-describedby="errors.email ? 'email-error' : null"
+                    @blur="validateField('email')"
+                  >
+                  <span class="form-error" id="email-error" x-show="errors.email" x-text="errors.email" role="alert"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="message">Opis problemu <span class="form-required" aria-label="pole wymagane">*</span></label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    x-model="form.message"
+                    placeholder="Opisz problem lub zakres prac..."
+                    aria-required="true"
+                    :aria-invalid="errors.message ? 'true' : 'false'"
+                    :aria-describedby="errors.message ? 'message-error' : null"
+                    @blur="validateField('message')"
+                  ></textarea>
+                  <span class="form-error" id="message-error" x-show="errors.message" x-text="errors.message" role="alert"></span>
+                </div>
+
+                <div x-show="submitted" class="form-success" role="alert">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                  <p>Dziękujemy! Twoja wiadomość została wysłana. Skontaktujemy się z Tobą wkrótce.</p>
+                </div>
+
+                <button type="submit" class="btn btn--accent btn--lg btn--full" :disabled="loading" x-show="!submitted">
+                  <span x-show="!loading">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+                    Wyślij wiadomość
+                  </span>
+                  <span x-show="loading" class="btn__loading">
+                    <svg class="spin" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 4V1L8 5l4 4V6c3.31 0 6 2.69 6 6 0 1.01-.25 1.97-.7 2.8l1.46 1.46C19.54 15.03 20 13.57 20 12c0-4.42-3.58-8-8-8zm0 14c-3.31 0-6-2.69-6-6 0-1.01.25-1.97.7-2.8L5.24 7.74C4.46 8.97 4 10.43 4 12c0 4.42 3.58 8 8 8v3l4-4-4-4v3z"/></svg>
+                    Wysyłanie...
+                  </span>
+                </button>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="footer__logo" aria-label="Elektrostyk strona główna">
+            <svg width="32" height="32" viewBox="0 0 36 36" aria-hidden="true">
+              <rect width="36" height="36" rx="4" fill="#F5C518"/>
+              <path d="M20 4L8 20h10l-2 12 14-16H20L20 4z" fill="#0a0a0a"/>
+            </svg>
+            <span>Elektrostyk</span>
+          </a>
+          <p class="footer__tagline">Profesjonalne usługi elektryczne 24h w Warszawie i okolicach.</p>
+          <a href="tel:+48538530800" class="footer__phone">+48 538 530 800</a>
+        </div>
+        <nav class="footer__nav" aria-label="Nawigacja w stopce">
+          <h3 class="footer__nav-title">Nawigacja</h3>
+          <ul>
+            <li><a href="index.html">Strona główna</a></li>
+            <li><a href="uslugi.html">Usługi</a></li>
+            <li><a href="jakosc.html">Jakość</a></li>
+            <li><a href="galeria.html">Galeria</a></li>
+            <li><a href="porady.html">Porady</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </nav>
+        <div class="footer__services">
+          <h3 class="footer__nav-title">Usługi</h3>
+          <ul>
+            <li>Awarie elektryczne 24h</li>
+            <li>Instalacje elektryczne</li>
+            <li>Pomiary elektryczne</li>
+            <li>Remonty i modernizacje</li>
+            <li>Oświetlenie LED</li>
+            <li>Instalacje przemysłowe</li>
+          </ul>
+        </div>
+        <div class="footer__contact">
+          <h3 class="footer__nav-title">Kontakt</h3>
+          <address>
+            <p>Glant Sp. z o.o.</p>
+            <p>ul. Zygmunta Słomińskiego 1/42A</p>
+            <p>00-204 Warszawa</p>
+            <p>NIP: 5252683194</p>
+            <p><a href="tel:+48538530800">+48 538 530 800</a></p>
+            <p><a href="mailto:biuro@glant.pl">biuro@glant.pl</a></p>
+          </address>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; <span id="year"></span> Elektrostyk / Glant Sp. z o.o. Wszelkie prawa zastrzeżone.</p>
+        <p class="footer__bottom-note">Usługi elektryczne Warszawa • Elektryk 24h • Pomiary elektryczne</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="tel:+48538530800" class="float-call" aria-label="Zadzwoń teraz: +48 538 530 800">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+  </a>
+
+  <script src="https://unpkg.com/alpinejs@3.14.1/dist/cdn.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <script>
+    function contactForm() {
+      return {
+        form: { name: '', phone: '', email: '', message: '' },
+        errors: {},
+        loading: false,
+        submitted: false,
+        validateField(field) {
+          const v = this.form[field]?.trim();
+          if (field === 'name' && !v) this.errors.name = 'Imię i nazwisko jest wymagane.';
+          else if (field === 'name') delete this.errors.name;
+          if (field === 'phone' && !v) this.errors.phone = 'Numer telefonu jest wymagany.';
+          else if (field === 'phone') delete this.errors.phone;
+          if (field === 'email' && v && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) this.errors.email = 'Podaj prawidłowy adres email.';
+          else if (field === 'email') delete this.errors.email;
+          if (field === 'message' && !v) this.errors.message = 'Opis problemu jest wymagany.';
+          else if (field === 'message') delete this.errors.message;
+        },
+        validate() {
+          ['name','phone','message'].forEach(f => this.validateField(f));
+          if (this.form.email.trim()) this.validateField('email');
+          return Object.keys(this.errors).length === 0;
+        },
+        async submit() {
+          if (!this.validate()) return;
+          this.loading = true;
+          await new Promise(r => setTimeout(r, 1200));
+          this.loading = false;
+          this.submitted = true;
+        }
+      }
+    }
+  </script>
+</body>
+</html>

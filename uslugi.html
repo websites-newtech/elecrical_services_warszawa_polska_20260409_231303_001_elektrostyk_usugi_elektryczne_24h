@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Usługi elektryczne Warszawa – instalacje, naprawy, pomiary elektryczne, modernizacje. Elektryk 24h. Zadzwoń: +48 538 530 800">
+  <meta property="og:title" content="Usługi Elektryczne – Elektrostyk Warszawa">
+  <title>Usługi Elektryczne – Elektrostyk Warszawa</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Przejdź do treści</a>
+
+  <header class="navbar" id="navbar" x-data="{ open: false }" @scroll.window="$el.classList.toggle('scrolled', window.scrollY > 40)">
+    <div class="navbar__inner container">
+      <a href="index.html" class="navbar__logo" aria-label="Elektrostyk – strona główna">
+        <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true" focusable="false">
+          <rect width="36" height="36" rx="4" fill="#F5C518"/>
+          <path d="M20 4L8 20h10l-2 12 14-16H20L20 4z" fill="#0a0a0a"/>
+        </svg>
+        <span class="navbar__brand">Elektrostyk</span>
+      </a>
+      <nav class="navbar__nav" :class="{ 'navbar__nav--open': open }" aria-label="Nawigacja główna">
+        <a href="index.html" class="navbar__link">Strona główna</a>
+        <a href="uslugi.html" class="navbar__link" aria-current="page">Usługi</a>
+        <a href="jakosc.html" class="navbar__link">Jakość</a>
+        <a href="galeria.html" class="navbar__link">Galeria</a>
+        <a href="porady.html" class="navbar__link">Porady</a>
+        <a href="kontakt.html" class="navbar__link">Kontakt</a>
+        <a href="tel:+48538530800" class="btn btn--accent navbar__cta">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+          +48 538 530 800
+        </a>
+      </nav>
+      <button class="navbar__hamburger" @click="open = !open" :aria-expanded="open.toString()" aria-label="Otwórz menu">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-label section-label--light">Zakres prac</span>
+        <h1 class="page-hero__title">Nasze usługi</h1>
+        <p class="page-hero__desc">Kompletna oferta usług elektrycznych dla domu, biura i przemysłu. Działamy w Warszawie i okolicach, 24 godziny na dobę.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="services-detail">
+
+          <article class="service-detail-card" data-animate>
+            <div class="service-detail-card__header">
+              <div class="service-detail-card__icon" aria-hidden="true">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor"><path d="M7 2v11h3v9l7-12h-4l4-8z"/></svg>
+              </div>
+              <div>
+                <h2 class="service-detail-card__title">Awarie i naprawy elektryczne</h2>
+                <p class="service-detail-card__subtitle">Natychmiastowa interwencja 24/7</p>
+              </div>
+            </div>
+            <div class="service-detail-card__body">
+              <p>Pomagamy w każdej awaryjnej sytuacji – uszkodzenie gniazda, wyłącznika, bezpiecznika, przewodu, oświetlenia i wiele innych problemów. Jesteśmy do Państwa dyspozycji przez całą dobę, przez siedem dni w tygodniu, w niedziele i święta.</p>
+              <ul class="service-detail-card__list">
+                <li>Naprawa gniazd i wyłączników</li>
+                <li>Wymiana bezpieczników i wkładek</li>
+                <li>Naprawa uszkodzonych przewodów</li>
+                <li>Awarie oświetlenia</li>
+                <li>Problemy z rozdzielnicą</li>
+                <li>Szybka diagnoza i wycena</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service-detail-card" data-animate>
+            <div class="service-detail-card__header">
+              <div class="service-detail-card__icon" aria-hidden="true">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+              </div>
+              <div>
+                <h2 class="service-detail-card__title">Instalacje elektryczne</h2>
+                <p class="service-detail-card__subtitle">Domowe i przemysłowe</p>
+              </div>
+            </div>
+            <div class="service-detail-card__body">
+              <p>Wykonujemy instalacje, konserwacje, remonty, naprawy w pełnym zakresie — od najdrobniejszych po bardzo skomplikowane i rozległe prace. Naprawiamy wszystkie rodzaje instalacji elektrycznych — jedno i trójfazowe, domowe i przemysłowe.</p>
+              <ul class="service-detail-card__list">
+                <li>Instalacje jedno- i trójfazowe</li>
+                <li>Instalacje domowe i mieszkaniowe</li>
+                <li>Instalacje przemysłowe</li>
+                <li>Zasilanie halogeny, LED, świetlówki</li>
+                <li>Zasilanie maszyn i urządzeń</li>
+                <li>Wystawiamy faktury VAT</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service-detail-card" data-animate>
+            <div class="service-detail-card__header">
+              <div class="service-detail-card__icon" aria-hidden="true">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14l-5-5 1.41-1.41L12 14.17l7.59-7.59L21 8l-9 9z"/></svg>
+              </div>
+              <div>
+                <h2 class="service-detail-card__title">Pomiary elektryczne</h2>
+                <p class="service-detail-card__subtitle">Certyfikowane pomiary i protokoły</p>
+              </div>
+            </div>
+            <div class="service-detail-card__body">
+              <p>Każda instalacja elektryczna powinna być sprawna i przede wszystkim bezpieczna. Przepisy prawa budowlanego nakładają obowiązek przeprowadzania okresowych pomiarów instalacji elektrycznych. Prawidłowo wykonane pomiary dają informację o stanie technicznym instalacji.</p>
+              <ul class="service-detail-card__list">
+                <li>Pomiary ochrony przeciwporażeniowej</li>
+                <li>Badania wyłączników różnicowoprądowych</li>
+                <li>Pomiary rezystancji izolacji</li>
+                <li>Sprawdzenie ciągłości przewodów ochronnych</li>
+                <li>Pomiary impedancji pętli zwarcia</li>
+                <li>Protokoły pomiarowe zgodne z normami</li>
+                <li>Decyzja o dopuszczeniu do eksploatacji</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service-detail-card" data-animate>
+            <div class="service-detail-card__header">
+              <div class="service-detail-card__icon" aria-hidden="true">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor"><path d="M22.7 19l-9.1-9.1c.9-2.3.4-5-1.5-6.9-2-2-5-2.4-7.4-1.3L9 6 6 9 1.6 4.7C.4 7.1.9 10.1 2.9 12.1c1.9 1.9 4.6 2.4 6.9 1.5l9.1 9.1c.4.4 1 .4 1.4 0l2.3-2.3c.5-.4.5-1.1.1-1.4z"/></svg>
+              </div>
+              <div>
+                <h2 class="service-detail-card__title">Remonty i modernizacje</h2>
+                <p class="service-detail-card__subtitle">Upgrade do nowoczesnych standardów</p>
+              </div>
+            </div>
+            <div class="service-detail-card__body">
+              <p>Doradzamy jak modernizować i modernizujemy istniejące instalacje elektryczne. Wymieniamy przestarzałe rozdzielnice, dostosowujemy instalacje do aktualnych norm i potrzeb klienta.</p>
+              <ul class="service-detail-card__list">
+                <li>Wymiana starych rozdzielnic</li>
+                <li>Modernizacja instalacji aluminiowych na miedziane</li>
+                <li>Dostosowanie do norm budowlanych</li>
+                <li>Rozbudowa instalacji elektrycznej</li>
+                <li>Zwiększenie liczby obwodów</li>
+                <li>Doradztwo techniczne</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service-detail-card" data-animate>
+            <div class="service-detail-card__header">
+              <div class="service-detail-card__icon" aria-hidden="true">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16h6v-6h4l-7-7-7 7h4v6zm-4 2h14v2H5v-2z"/></svg>
+              </div>
+              <div>
+                <h2 class="service-detail-card__title">Oświetlenie LED</h2>
+                <p class="service-detail-card__subtitle">Ekonomiczne i nowoczesne rozwiązania</p>
+              </div>
+            </div>
+            <div class="service-detail-card__body">
+              <p>Oferujemy pomoc w wyborze najbardziej nowoczesnych i ekonomicznych rozwiązań oświetlenia. Nasi pracownicy mają bardzo duże doświadczenie w obsłudze serwisowej różnego rodzaju oświetlenia.</p>
+              <ul class="service-detail-card__list">
+                <li>Montaż opraw LED</li>
+                <li>Wymiana świetlówek na LED</li>
+                <li>Oświetlenie domu, mieszkania, firmy</li>
+                <li>Oświetlenie ogrodowe i zewnętrzne</li>
+                <li>Dobór energooszczędnych rozwiązań</li>
+                <li>Serwis i konserwacja oświetlenia</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="services-cta-box" data-animate>
+          <div class="services-cta-box__content">
+            <h3>Potrzebujesz wyceny lub pomocy?</h3>
+            <p>Jesteśmy dostępni 24 godziny na dobę, 7 dni w tygodniu. Gwarantujemy usługi najwyższej jakości i atrakcyjne ceny.</p>
+          </div>
+          <div class="services-cta-box__action">
+            <a href="tel:+48538530800" class="btn btn--accent btn--lg">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+              +48 538 530 800
+            </a>
+            <a href="kontakt.html" class="btn btn--outline-dark">Napisz do nas</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="footer__logo" aria-label="Elektrostyk strona główna">
+            <svg width="32" height="32" viewBox="0 0 36 36" aria-hidden="true">
+              <rect width="36" height="36" rx="4" fill="#F5C518"/>
+              <path d="M20 4L8 20h10l-2 12 14-16H20L20 4z" fill="#0a0a0a"/>
+            </svg>
+            <span>Elektrostyk</span>
+          </a>
+          <p class="footer__tagline">Profesjonalne usługi elektryczne 24h w Warszawie i okolicach.</p>
+          <a href="tel:+48538530800" class="footer__phone">+48 538 530 800</a>
+        </div>
+        <nav class="footer__nav" aria-label="Nawigacja w stopce">
+          <h3 class="footer__nav-title">Nawigacja</h3>
+          <ul>
+            <li><a href="index.html">Strona główna</a></li>
+            <li><a href="uslugi.html">Usługi</a></li>
+            <li><a href="jakosc.html">Jakość</a></li>
+            <li><a href="galeria.html">Galeria</a></li>
+            <li><a href="porady.html">Porady</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </nav>
+        <div class="footer__services">
+          <h3 class="footer__nav-title">Usługi</h3>
+          <ul>
+            <li>Awarie elektryczne 24h</li>
+            <li>Instalacje elektryczne</li>
+            <li>Pomiary elektryczne</li>
+            <li>Remonty i modernizacje</li>
+            <li>Oświetlenie LED</li>
+            <li>Instalacje przemysłowe</li>
+          </ul>
+        </div>
+        <div class="footer__contact">
+          <h3 class="footer__nav-title">Kontakt</h3>
+          <address>
+            <p>Glant Sp. z o.o.</p>
+            <p>ul. Zygmunta Słomińskiego 1/42A</p>
+            <p>00-204 Warszawa</p>
+            <p>NIP: 5252683194</p>
+            <p><a href="tel:+48538530800">+48 538 530 800</a></p>
+            <p><a href="mailto:biuro@glant.pl">biuro@glant.pl</a></p>
+          </address>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; <span id="year"></span> Elektrostyk / Glant Sp. z o.o. Wszelkie prawa zastrzeżone.</p>
+        <p class="footer__bottom-note">Usługi elektryczne Warszawa • Elektryk 24h • Pomiary elektryczne</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="tel:+48538530800" class="float-call" aria-label="Zadzwoń teraz: +48 538 530 800">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+  </a>
+
+  <script src="https://unpkg.com/alpinejs@3.14.1/dist/cdn.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

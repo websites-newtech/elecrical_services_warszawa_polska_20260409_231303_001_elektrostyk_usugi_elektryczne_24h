@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Porady elektryczne Elektrostyk – kolory przewodów, wymiana bezpiecznika, wymiana żarówki. Bezpieczna eksploatacja instalacji elektrycznej.">
+  <title>Porady Elektryczne – Elektrostyk Warszawa</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Przejdź do treści</a>
+
+  <header class="navbar" id="navbar" x-data="{ open: false }" @scroll.window="$el.classList.toggle('scrolled', window.scrollY > 40)">
+    <div class="navbar__inner container">
+      <a href="index.html" class="navbar__logo" aria-label="Elektrostyk – strona główna">
+        <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true" focusable="false">
+          <rect width="36" height="36" rx="4" fill="#F5C518"/>
+          <path d="M20 4L8 20h10l-2 12 14-16H20L20 4z" fill="#0a0a0a"/>
+        </svg>
+        <span class="navbar__brand">Elektrostyk</span>
+      </a>
+      <nav class="navbar__nav" :class="{ 'navbar__nav--open': open }" aria-label="Nawigacja główna">
+        <a href="index.html" class="navbar__link">Strona główna</a>
+        <a href="uslugi.html" class="navbar__link">Usługi</a>
+        <a href="jakosc.html" class="navbar__link">Jakość</a>
+        <a href="galeria.html" class="navbar__link">Galeria</a>
+        <a href="porady.html" class="navbar__link" aria-current="page">Porady</a>
+        <a href="kontakt.html" class="navbar__link">Kontakt</a>
+        <a href="tel:+48538530800" class="btn btn--accent navbar__cta">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+          +48 538 530 800
+        </a>
+      </nav>
+      <button class="navbar__hamburger" @click="open = !open" :aria-expanded="open.toString()" aria-label="Otwórz menu">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-label section-label--light">Wiedza i bezpieczeństwo</span>
+        <h1 class="page-hero__title">Porady elektryczne</h1>
+        <p class="page-hero__desc">Przydatne informacje dla użytkowników instalacji elektrycznych. Pamiętaj — przy poważnych pracach zawsze wzywaj specjalistę.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+
+        <div class="tips-warning tips-warning--lg" data-animate>
+          <div class="tips-warning__icon" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L1 21h22L12 2zm0 3.5L20.5 19h-17L12 5.5zM11 10v4h2v-4h-2zm0 6v2h2v-2h-2z"/></svg>
+          </div>
+          <div>
+            <h2>Ważne ostrzeżenie bezpieczeństwa</h2>
+            <p>Nie wykonuj napraw instalacji elektrycznej samodzielnie. Samodzielna naprawa bez odpowiedniej wiedzy, umiejętności, doświadczenia i uprawnień może stanowić zagrożenie dla mienia, zdrowia, a nawet życia. W razie wątpliwości — <a href="tel:+48538530800">zadzwoń do nas</a>.</p>
+          </div>
+        </div>
+
+        <div class="tips-articles">
+
+          <article class="tip-article" id="bezpieczenstwo" data-animate>
+            <div class="tip-article__header">
+              <span class="tip-article__num" aria-hidden="true">00</span>
+              <h2 class="tip-article__title">Zasady bezpieczeństwa</h2>
+            </div>
+            <div class="tip-article__body">
+              <ul class="tip-article__safety-list">
+                <li>Chroń instalację elektryczną przed uszkodzeniami mechanicznymi. Niezabezpieczone elementy narażone są na uszkodzenia np. przez zwierzęta domowe.</li>
+                <li>Nigdy nie włączaj uszkodzonych sprzętów RTV lub AGD.</li>
+                <li>W pomieszczeniach o podwyższonym stopniu wilgotności stosuj tylko sprzęt odpowiednio zabezpieczony.</li>
+                <li>Nie stosuj na zewnątrz sprzętu przeznaczonego tylko do użytku wewnątrz pomieszczeń.</li>
+                <li>Chcesz coś zmienić w instalacji elektrycznej i masz wątpliwości? <a href="kontakt.html">Skontaktuj się z nami</a>.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="tip-article" id="kolory" data-animate>
+            <div class="tip-article__header">
+              <span class="tip-article__num" aria-hidden="true">01</span>
+              <h2 class="tip-article__title">Kolory przewodów elektrycznych</h2>
+            </div>
+            <div class="tip-article__body">
+              <p>Oznaczanie przewodów za pomocą barw ich izolacji jest bardzo praktyczne i skuteczne. Nie ma bowiem możliwości, że nie zostanie zauważone lub przypadkowo usunięte.</p>
+              <div class="wire-colors">
+                <div class="wire-color wire-color--pe">
+                  <div class="wire-color__swatch" aria-hidden="true"></div>
+                  <div class="wire-color__info">
+                    <strong>Żółto-zielony</strong>
+                    <span>Przewód ochronny (PE)</span>
+                  </div>
+                </div>
+                <div class="wire-color wire-color--n">
+                  <div class="wire-color__swatch" aria-hidden="true"></div>
+                  <div class="wire-color__info">
+                    <strong>Niebieski</strong>
+                    <span>Przewód neutralny (N)</span>
+                  </div>
+                </div>
+                <div class="wire-color wire-color--l1">
+                  <div class="wire-color__swatch" aria-hidden="true"></div>
+                  <div class="wire-color__info">
+                    <strong>Brązowy</strong>
+                    <span>Przewód fazowy (L / L1)</span>
+                  </div>
+                </div>
+                <div class="wire-color wire-color--l2">
+                  <div class="wire-color__swatch" aria-hidden="true"></div>
+                  <div class="wire-color__info">
+                    <strong>Czarny</strong>
+                    <span>Przewód fazowy (L2)</span>
+                  </div>
+                </div>
+                <div class="wire-color wire-color--l3">
+                  <div class="wire-color__swatch" aria-hidden="true"></div>
+                  <div class="wire-color__info">
+                    <strong>Szary</strong>
+                    <span>Przewód fazowy (L3)</span>
+                  </div>
+                </div>
+              </div>
+              <div class="tip-article__callout">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2L1 21h22L12 2zm0 3.5L20.5 19h-17L12 5.5zM11 10v4h2v-4h-2zm0 6v2h2v-2h-2z"/></svg>
+                <p><strong>Uwaga:</strong> Najczęstszą pomyłką jest zastosowanie niewłaściwych przewodów do podłączenia podwójnego wyłącznika żyrandola. Tam gdzie jest prąd elektryczny, nie ma miejsca na żarty czy pomyłki. Zawsze zachowaj czujność i jak najdalej idącą ostrożność.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="tip-article" id="bezpiecznik" data-animate>
+            <div class="tip-article__header">
+              <span class="tip-article__num" aria-hidden="true">02</span>
+              <h2 class="tip-article__title">Jak wymienić bezpiecznik</h2>
+            </div>
+            <div class="tip-article__body">
+              <p>Energia elektryczna jest podstawowym "paliwem" służącym do zasilania większości urządzeń w naszych domach. Aby zapewnić bezpieczną pracę tych urządzeń wymyślono bezpieczniki. Ich rolą jest kontrolowanie natężenia przepływającego prądu.</p>
+              <div class="tip-article__types">
+                <div class="tip-article__type">
+                  <h3>Bezpiecznik topikowy</h3>
+                  <p>Najczęściej stosowany w starszych instalacjach elektrycznych. Główną częścią jest drucik, który podczas przepływu prądu o dużej wartości nagrzewa się i ulega stopieniu. <strong>Bezpiecznik topikowy można tylko wymienić na nowy, o tych samych parametrach.</strong> Nigdy nie wolno go naprawiać.</p>
+                </div>
+                <div class="tip-article__type">
+                  <h3>Bezpiecznik automatyczny</h3>
+                  <p>Następca bezpiecznika topikowego. Nierozbieralny, w pełni automatyczny, do wielokrotnego użytku. Po sprawdzeniu i usunięciu przyczyny zadziałania bezpiecznika, wystarczy go ponownie włączyć — przesunąć przełącznik do góry lub wcisnąć przycisk.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="tip-article" id="zarowki" data-animate>
+            <div class="tip-article__header">
+              <span class="tip-article__num" aria-hidden="true">03</span>
+              <h2 class="tip-article__title">Wymiana żarówki</h2>
+            </div>
+            <div class="tip-article__body">
+              <p>Wydaje się, że wymiana żarówki to prosta sprawa. Należy jednak przestrzegać podstawowych zasad bezpieczeństwa.</p>
+              <ol class="tip-article__steps">
+                <li><strong>Poczekaj min. 5 minut</strong> — nigdy nie wymieniaj rozgrzanej żarówki. Możesz się oparzyć lub skaleczyć szkłem.</li>
+                <li><strong>Odłącz zasilanie</strong> — sprawdź, czy zasilanie żarówki zostało odłączone.</li>
+                <li><strong>Sprawdź bańkę</strong> — upewnij się, że bańka żarówki nie jest pęknięta.</li>
+                <li><strong>Wymień żarówkę</strong> — jeśli powyższe warunki zostały spełnione, możesz przystąpić do wymiany.</li>
+              </ol>
+              <p>Oferujemy pomoc w wyborze najbardziej nowoczesnych i ekonomicznych rozwiązań oświetlenia — od tradycyjnych żarówek, przez świetlówki, do energooszczędnych LED.</p>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="tips-cta" data-animate>
+          <h3>Masz problem z instalacją elektryczną?</h3>
+          <p>Nie ryzykuj. Skontaktuj się z nami — wspólnie rozwiążemy każdy problem.</p>
+          <a href="tel:+48538530800" class="btn btn--accent btn--lg">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+            +48 538 530 800
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="footer__logo" aria-label="Elektrostyk strona główna">
+            <svg width="32" height="32" viewBox="0 0 36 36" aria-hidden="true">
+              <rect width="36" height="36" rx="4" fill="#F5C518"/>
+              <path d="M20 4L8 20h10l-2 12 14-16H20L20 4z" fill="#0a0a0a"/>
+            </svg>
+            <span>Elektrostyk</span>
+          </a>
+          <p class="footer__tagline">Profesjonalne usługi elektryczne 24h w Warszawie i okolicach.</p>
+          <a href="tel:+48538530800" class="footer__phone">+48 538 530 800</a>
+        </div>
+        <nav class="footer__nav" aria-label="Nawigacja w stopce">
+          <h3 class="footer__nav-title">Nawigacja</h3>
+          <ul>
+            <li><a href="index.html">Strona główna</a></li>
+            <li><a href="uslugi.html">Usługi</a></li>
+            <li><a href="jakosc.html">Jakość</a></li>
+            <li><a href="galeria.html">Galeria</a></li>
+            <li><a href="porady.html">Porady</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </nav>
+        <div class="footer__services">
+          <h3 class="footer__nav-title">Usługi</h3>
+          <ul>
+            <li>Awarie elektryczne 24h</li>
+            <li>Instalacje elektryczne</li>
+            <li>Pomiary elektryczne</li>
+            <li>Remonty i modernizacje</li>
+            <li>Oświetlenie LED</li>
+            <li>Instalacje przemysłowe</li>
+          </ul>
+        </div>
+        <div class="footer__contact">
+          <h3 class="footer__nav-title">Kontakt</h3>
+          <address>
+            <p>Glant Sp. z o.o.</p>
+            <p>ul. Zygmunta Słomińskiego 1/42A</p>
+            <p>00-204 Warszawa</p>
+            <p>NIP: 5252683194</p>
+            <p><a href="tel:+48538530800">+48 538 530 800</a></p>
+            <p><a href="mailto:biuro@glant.pl">biuro@glant.pl</a></p>
+          </address>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; <span id="year"></span> Elektrostyk / Glant Sp. z o.o. Wszelkie prawa zastrzeżone.</p>
+        <p class="footer__bottom-note">Usługi elektryczne Warszawa • Elektryk 24h • Pomiary elektryczne</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="tel:+48538530800" class="float-call" aria-label="Zadzwoń teraz: +48 538 530 800">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+  </a>
+
+  <script src="https://unpkg.com/alpinejs@3.14.1/dist/cdn.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Polityka jakości Elektrostyk – wykwalifikowani elektrycy, uprawnienia SEP, najwyższa jakość materiałów i pracy. Warszawa 24h.">
+  <title>Polityka Jakości – Elektrostyk Warszawa</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Przejdź do treści</a>
+
+  <header class="navbar" id="navbar" x-data="{ open: false }" @scroll.window="$el.classList.toggle('scrolled', window.scrollY > 40)">
+    <div class="navbar__inner container">
+      <a href="index.html" class="navbar__logo" aria-label="Elektrostyk – strona główna">
+        <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true" focusable="false">
+          <rect width="36" height="36" rx="4" fill="#F5C518"/>
+          <path d="M20 4L8 20h10l-2 12 14-16H20L20 4z" fill="#0a0a0a"/>
+        </svg>
+        <span class="navbar__brand">Elektrostyk</span>
+      </a>
+      <nav class="navbar__nav" :class="{ 'navbar__nav--open': open }" aria-label="Nawigacja główna">
+        <a href="index.html" class="navbar__link">Strona główna</a>
+        <a href="uslugi.html" class="navbar__link">Usługi</a>
+        <a href="jakosc.html" class="navbar__link" aria-current="page">Jakość</a>
+        <a href="galeria.html" class="navbar__link">Galeria</a>
+        <a href="porady.html" class="navbar__link">Porady</a>
+        <a href="kontakt.html" class="navbar__link">Kontakt</a>
+        <a href="tel:+48538530800" class="btn btn--accent navbar__cta">
+          <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+          +48 538 530 800
+        </a>
+      </nav>
+      <button class="navbar__hamburger" @click="open = !open" :aria-expanded="open.toString()" aria-label="Otwórz menu">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-label section-label--light">Nasze wartości</span>
+        <h1 class="page-hero__title">Polityka Jakości</h1>
+        <p class="page-hero__desc">Najważniejsi dla nas są nasi Klienci. Naszym celem jest ich satysfakcja oraz lojalność.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="quality-layout">
+          <div class="quality-image" data-animate>
+            <img src="assets/images/image_005.jpg" alt="Przewody elektryczne – jakość materiałów" loading="lazy" width="600" height="700">
+          </div>
+          <div class="quality-content" data-animate>
+            <span class="section-label">Kim jesteśmy</span>
+            <h2 class="section-title">Kompromisy?<br>Nie znamy<br>tego słowa.</h2>
+            <div class="quality-text">
+              <p class="quality-text__lead">Najważniejsi dla nas są nasi Klienci. Naszym celem jest ich satysfakcja oraz lojalność.</p>
+              <p>Cel ten realizujemy poprzez zatrudnianie wykwalifikowanego personelu posiadającego niezbędną wiedzę teoretyczną i umiejętności praktyczne poparte wieloletnim doświadczeniem oraz wysoką kulturę osobistą.</p>
+              <p>Nie uznajemy kompromisów w kwestii jakości naszej pracy oraz użytych materiałów i narzędzi.</p>
+              <p>Nasza Polityka Jakości oraz wynikające z niej zobowiązania znane są i realizowane przez wszystkich naszych pracowników.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark">
+      <div class="container">
+        <div class="section-header" data-animate>
+          <span class="section-label section-label--light">Nasz zespół</span>
+          <h2 class="section-title section-title--light">Fachowcy z pasją</h2>
+        </div>
+        <div class="quality-features">
+          <div class="quality-feature" data-animate style="--stagger: 0">
+            <div class="quality-feature__number" aria-hidden="true">01</div>
+            <h3>Wieloletnie doświadczenie</h3>
+            <p>Nasz personel to elektrycy z pasją wykonujący swoją pracę i nieustannie dokształcający się. Wieloletnie doświadczenie to podstawa naszej działalności.</p>
+          </div>
+          <div class="quality-feature" data-animate style="--stagger: 1">
+            <div class="quality-feature__number" aria-hidden="true">02</div>
+            <h3>Uprawnienia SEP do 110 kV</h3>
+            <p>Posiadamy państwowe uprawnienia nawet do 110 kV (SEP). To jeden z najwyższych możliwych stopni uprawnień elektrycznych w Polsce.</p>
+          </div>
+          <div class="quality-feature" data-animate style="--stagger: 2">
+            <div class="quality-feature__number" aria-hidden="true">03</div>
+            <h3>Ciągłe doskonalenie</h3>
+            <p>Rynek elektryczny dynamicznie się zmienia. Nasze kadry nieustannie się dokształcają, aby zawsze być na bieżąco z nowymi technologiami i normami.</p>
+          </div>
+          <div class="quality-feature" data-animate style="--stagger: 3">
+            <div class="quality-feature__number" aria-hidden="true">04</div>
+            <h3>Jakość materiałów</h3>
+            <p>Używamy wyłącznie sprawdzonych, certyfikowanych materiałów. Jakość narzędzi i części jest tak samo ważna jak jakość wykonania.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="emergency-cta" aria-label="Kontakt">
+      <div class="container emergency-cta__inner">
+        <div class="emergency-cta__text" data-animate>
+          <span class="emergency-cta__tag">Doświadczeni specjaliści</span>
+          <h2 class="emergency-cta__title">Zadzwoń do nas,<br>uzyskasz fachową pomoc.</h2>
+        </div>
+        <div class="emergency-cta__action" data-animate>
+          <a href="tel:+48538530800" class="btn btn--accent btn--xl">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+            +48 538 530 800
+          </a>
+          <span class="emergency-cta__note">Czynne 24h / 7 dni w tygodniu</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="index.html" class="footer__logo" aria-label="Elektrostyk strona główna">
+            <svg width="32" height="32" viewBox="0 0 36 36" aria-hidden="true">
+              <rect width="36" height="36" rx="4" fill="#F5C518"/>
+              <path d="M20 4L8 20h10l-2 12 14-16H20L20 4z" fill="#0a0a0a"/>
+            </svg>
+            <span>Elektrostyk</span>
+          </a>
+          <p class="footer__tagline">Profesjonalne usługi elektryczne 24h w Warszawie i okolicach.</p>
+          <a href="tel:+48538530800" class="footer__phone">+48 538 530 800</a>
+        </div>
+        <nav class="footer__nav" aria-label="Nawigacja w stopce">
+          <h3 class="footer__nav-title">Nawigacja</h3>
+          <ul>
+            <li><a href="index.html">Strona główna</a></li>
+            <li><a href="uslugi.html">Usługi</a></li>
+            <li><a href="jakosc.html">Jakość</a></li>
+            <li><a href="galeria.html">Galeria</a></li>
+            <li><a href="porady.html">Porady</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+          </ul>
+        </nav>
+        <div class="footer__services">
+          <h3 class="footer__nav-title">Usługi</h3>
+          <ul>
+            <li>Awarie elektryczne 24h</li>
+            <li>Instalacje elektryczne</li>
+            <li>Pomiary elektryczne</li>
+            <li>Remonty i modernizacje</li>
+            <li>Oświetlenie LED</li>
+            <li>Instalacje przemysłowe</li>
+          </ul>
+        </div>
+        <div class="footer__contact">
+          <h3 class="footer__nav-title">Kontakt</h3>
+          <address>
+            <p>Glant Sp. z o.o.</p>
+            <p>ul. Zygmunta Słomińskiego 1/42A</p>
+            <p>00-204 Warszawa</p>
+            <p>NIP: 5252683194</p>
+            <p><a href="tel:+48538530800">+48 538 530 800</a></p>
+            <p><a href="mailto:biuro@glant.pl">biuro@glant.pl</a></p>
+          </address>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; <span id="year"></span> Elektrostyk / Glant Sp. z o.o. Wszelkie prawa zastrzeżone.</p>
+        <p class="footer__bottom-note">Usługi elektryczne Warszawa • Elektryk 24h • Pomiary elektryczne</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="tel:+48538530800" class="float-call" aria-label="Zadzwoń teraz: +48 538 530 800">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+  </a>
+
+  <script src="https://unpkg.com/alpinejs@3.14.1/dist/cdn.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
